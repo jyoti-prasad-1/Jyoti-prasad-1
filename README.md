@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**jyoti-prasad-1/Jyoti-prasad-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Jyoti Prasad
 
-Here are some ideas to get you started:
+Aspiring Cybersecurity Professional and Engineering Student.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+- JEE Main 2026: 95.48 Percentile
+
+## Certifications
+- Cisco Introduction to Cybersecurity
+- AWS Cloud Fundamentals
+- Forage Cybersecurity Job Simulation
+
+## Current Learning
+- Python
+- Linux Basics
+- Networking
+- Cybersecurity Fundamentals
+
+## Projects
+- Password Strength Checker
+- Cybersecurity Notes Repository
+
+## Goal
+To build a career in Cybersecurity and contribute to securing digital infrastructure.
