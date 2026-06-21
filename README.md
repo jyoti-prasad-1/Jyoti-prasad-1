@@ -19,7 +19,9 @@ Aspiring Cybersecurity Professional and Engineering Student.
 
 ## Projects
 - Password Strength Checker
-- Cybersecurity Notes Repository
+- website security scanner
+- phishing link checker
+- cybersecurity toolkit
 
 ## Goal
 To build a career in Cybersecurity and contribute to securing digital infrastructure.
