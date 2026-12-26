@@ -3,8 +3,6 @@
 
 Cybersecurity and Engineering Student.
 
-## Education
-- JEE Main 2026: 95.48 Percentile
 
 ## Certifications
 - Cisco Introduction to Cybersecurity
