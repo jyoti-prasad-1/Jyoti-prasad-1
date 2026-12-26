@@ -1,7 +1,7 @@
 
 # Hi, I'm Jyoti Prasad
 
-Aspiring Cybersecurity Professional and Engineering Student.
+Cybersecurity and Engineering Student.
 
 ## Education
 - JEE Main 2026: 95.48 Percentile
